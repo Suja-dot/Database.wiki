@@ -12,8 +12,8 @@
 - result is stored in a result table, which is called the result-set.
 - when, selecting multiple columns using commas for separated column names.
 
-> `SELECT FirstName, LastName, City FROM customers;`
+> `SELECT 'COLUMN_NAME1', 'COLUMN_NAME2', ... FROM 'TABLE';`
 
 - if you want to selection all columns using asterisk(*)
 
-> `SELECT * FROM customers;`
+> `SELECT * FROM 'TABLE';`
