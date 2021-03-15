@@ -4,7 +4,7 @@
 ## SHOW 'TABLE'
 - display all of the tables in the currently selected database.
 
-## SHOW COLUMNS FROM 'TABLE'
+## SHOW 'COLUMNS' FROM 'TABLE'
 - display information about the columns in a given table.
 
 ## SELECT 'COLUMN_LIST' FROM 'TABLE' (COLUMN_LIST include one or more columns)
