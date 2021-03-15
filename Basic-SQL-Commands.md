@@ -1,4 +1,3 @@
-# Basic SQL Commands
 ## SHOW 'DATABASE'
 - display information contained in the database and its tables.
 
