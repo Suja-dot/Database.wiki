@@ -12,8 +12,23 @@
 - result is stored in a result table, which is called the result-set.
 - when, selecting multiple columns using commas for separated column names.
 
-> `SELECT 'COLUMN_NAME1', 'COLUMN_NAME2', ... FROM 'TABLE';`
+> `SELECT 'COLUMN1', 'COLUMN2', ... FROM 'TABLE';`
 
 - if you want to selection all columns using asterisk(*)
 
 > `SELECT * FROM 'TABLE';`
+
+- `DISTINCT` is used in conjunction with SELECT to **eliminate all duplicate** records and return only unique ones.
+
+> `SELECT DISTINCT 'COLUMN1', 'COLUMN2', ... FROM 'TABLE';`
+
+- `LIMIT` is used to retrieve just a **subset of records**
+
+> `SELECT 'COLUMN' FROM 'TABLE' LIMIT 'number of records';`
+
+- `OFFSET` is used to pick up a set of records. Below statement means, pick up j records, starting from the i position.
+
+> `SELECT 'COLUMN_LIST' FROM 'TABLE' OFFSET 'i' LIMIT 'j';`
+
+
+
