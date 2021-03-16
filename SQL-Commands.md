@@ -46,4 +46,4 @@
 
 - `CONCAT` is used to concatenate two or more text values and returns the concatenation string. (return value is 'COLUMN1_VALUE', 'COLUMN2_VALUE')
 
-> `SELECT CONCAT('COLUMN1', ',', 'COLUMN2') FROM 'TABLE;'
+> `SELECT CONCAT('COLUMN1', ',', 'COLUMN2') FROM 'TABLE';`
