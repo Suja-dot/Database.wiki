@@ -40,6 +40,10 @@
 
 > `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'CONDITION';`
 
+- `LIKE` is useful when specifying a search condition within your WHERE clause. (_For example, When 'PATTERN' is 'A%', return 'COLUMN1' value include 'A...'. 'Andrew', 'Anthony'..._)
+
+> `SELECT 'COLUMN' FROM 'TABLE' WHERE 'COLUMN1' LIKE 'PATTERN'`;
+
 - `BETWEEN 'VALUE1' AND 'VALUE2'` is selects values within a range
 
 > `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'COLUMN' BETWEEN 'VALUE1' AND 'VALUE2';`
