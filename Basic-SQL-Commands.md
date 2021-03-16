@@ -30,5 +30,8 @@
 
 > `SELECT 'COLUMN_LIST' FROM 'TABLE' OFFSET 'i' LIMIT 'j';`
 
+- `ORDER BY` is used with SELECT to **sort the returned data**. If you want to multiple columns sort using commas. (_When COLUMN1 value is same, compare COLUMN2 value_)
 
+> `SELECT * FROM 'TABLE' ORDER BY 'COLUMN';`
 
+> `SELECT * FROM 'TABLE' ORDER BY 'COLUMN1', 'COLUMN2' ...`
