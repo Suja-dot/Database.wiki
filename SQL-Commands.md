@@ -47,3 +47,7 @@
 - `CONCAT` is used to concatenate two or more text values and returns the concatenation string. (_return value is 'COLUMN1_VALUE', 'COLUMN2_VALUE'_)
 
 > `SELECT CONCAT('COLUMN1', ',', 'COLUMN2') FROM 'TABLE';`
+
+- `AS`, using a concatenation results in a new column
+
+> `SELECT CONCAT('COLUMN1',',','COLUMN2') AS 'NEW_COLUMN' FROM 'TABLE';`
