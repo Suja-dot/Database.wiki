@@ -17,3 +17,8 @@
 - calculate the sum for a column's values
 
 > `SELECT SUM('COLUMN') FROM 'TABLE';`
+
+### MIN
+- return the minimum value of an expression in a SELECT statement.
+
+> `SELECT MIN('COLUMN') AS 'NEW_COLUMN' FROM 'TABLE';`
