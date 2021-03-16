@@ -44,6 +44,6 @@
 
 > `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'COLUMN' BETWEEN 'VALUE1' AND 'VALUE2';`
 
-- `CONCAT` is used to concatenate two or more text values and returns the concatenation string. (return value is 'COLUMN1_VALUE', 'COLUMN2_VALUE')
+- `CONCAT` is used to concatenate two or more text values and returns the concatenation string. (_return value is 'COLUMN1_VALUE', 'COLUMN2_VALUE'_)
 
 > `SELECT CONCAT('COLUMN1', ',', 'COLUMN2') FROM 'TABLE';`
