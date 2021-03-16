@@ -1,0 +1,14 @@
+### UPPER & LOWER
+- in case of `UPPER` converts all letters in the specified string to uppercase. in case of `LOWER` converts the string to lowercase.
+
+> `SELECT 'COLUMN1', UPPER('COLUMN2') AS 'NEW_COLUMN' FROM 'TABLE';`
+
+### SQRT
+- returns the square root of given value in the argument
+
+> `SELECT 'COLUMN1', SQRT('COLUMN2') FROM 'TABLE';`
+
+### AVG
+- returns the average value of a numeric column
+
+> `SELECT AVG('COLUMN') FROM 'TABLE';`
