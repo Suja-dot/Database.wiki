@@ -12,3 +12,8 @@
 - returns the average value of a numeric column
 
 > `SELECT AVG('COLUMN') FROM 'TABLE';`
+
+### SUM
+- calculate the sum for a column's values
+
+> `SELECT SUM('COLUMN') FROM 'TABLE';`
