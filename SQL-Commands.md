@@ -34,12 +34,16 @@
 
 > `SELECT * FROM 'TABLE' ORDER BY 'COLUMN';`
 
-> `SELECT * FROM 'TABLE' ORDER BY 'COLUMN1', 'COLUMN2' ...`
+> `SELECT * FROM 'TABLE' ORDER BY 'COLUMN1', 'COLUMN2' ...;`
 
 - `WHERE` is used to extract only those records that fulfill a specified criterion.
 
-> `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'CONDITION'`
+> `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'CONDITION';`
 
 - `BETWEEN 'VALUE1' AND 'VALUE2'` is selects values within a range
 
-> `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'COLUMN' BETWEEN 'VALUE1' AND 'VALUE2'`
+> `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'COLUMN' BETWEEN 'VALUE1' AND 'VALUE2';`
+
+- `CONCAT` is used to concatenate two or more text values and returns the concatenation string. (return value is 'COLUMN1_VALUE', 'COLUMN2_VALUE')
+
+> `SELECT CONCAT('COLUMN1', ',', 'COLUMN2') FROM 'TABLE;'
