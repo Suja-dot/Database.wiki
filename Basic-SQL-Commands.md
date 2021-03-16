@@ -35,3 +35,11 @@
 > `SELECT * FROM 'TABLE' ORDER BY 'COLUMN';`
 
 > `SELECT * FROM 'TABLE' ORDER BY 'COLUMN1', 'COLUMN2' ...`
+
+- `WHERE` is used to extract only those records that fulfill a specified criterion.
+
+> `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'CONDITION'`
+
+- `BETWEEN 'VALUE1' AND 'VALUE2'` is selects values within a range
+
+> `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'COLUMN' BETWEEN 'VALUE1' AND 'VALUE2'`
