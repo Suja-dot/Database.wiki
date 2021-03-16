@@ -1,4 +1,4 @@
 - `AND`, TRUE if both expressions are TRUE
 - `OR`, TRUE if either expression is TRUE
-- `IN`, TRUE if the operand is equal to one of a list of expression
+- `IN`, TRUE if the operand is equal to one of a list of expression, the same result with single IN condition, instead of the multiple OR conditions.
 - `NOT`, Returns TRUE if expression is not TRUE
