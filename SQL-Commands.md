@@ -61,10 +61,12 @@
 > `SELECT 'TABLE1.COLUMN1', 'TABLE1.COLUMN2'... 'TABLE2.COLUMN1', 'TABLE2.COLUMN2'... FROM 'TABLE1', 'TABLE2' WHERE 'CONDITION' ...;`
 
 - INNER JOIN is equivalent to JOIN. It returns rows when there is a match between the tables.
-> `SELECT 'COLUMNS' FROM 'TABLE1' INNTER JOIN 'TABLE2' ON 'CONDITION'`
+> `SELECT 'COLUMNS' FROM 'TABLE1' INNTER JOIN 'TABLE2';`
 
+![IMAGE1](https://user-images.githubusercontent.com/79191046/111472117-003b3f80-876d-11eb-988b-2cff34aeca36.png)
 
-- LEFT JOIN
+- LEFT JOIN returns all rows from the left table, even if there are no matches in the right table
+> `SELECT 'COLUMNS' FROM 'TABLE1' LEFT OUTER JOIN 'TABLE2';`
 
 - RIGHT JOIN
 
