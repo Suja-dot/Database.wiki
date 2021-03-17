@@ -71,6 +71,30 @@
 - `RIGHT JOIN` returns all rows from the right table, even if there are no matches in the left table
 > `SELECT 'COLUMNS' FROM 'TABLE1' RIGHT OUTER JOIN 'TABLE2';`
 
+![IMAGE3](https://user-images.githubusercontent.com/79191046/111472977-e0f0e200-876d-11eb-8a27-0713341f5300.png)
+
 ## AS
 - used for custom names to table
 > `SELECT 'NICKNAME.COLUMN1', 'NICKNAME_COLUMN2' FROM 'TABLE' AS 'NICKNAME' WHERE 'CONDITION'...`
+
+## UNION
+- used to combine the result-sets of two or more SELECT statements
+- must have the **same number of columns**
+- must have the **same data type**
+- `UNION` will return **removing the duplicates**.
+
+> `SELECT 'COLUMNS' FROM 'TABLE' UNION SELECT 'COLUMNS' FROM 'TABLE2';`
+- If columns don't match exactly across all queries, you can use a NULL value
+
+> `SELECT 'COLUMNS1', 'COLUMNS2' FROM 'TABLE' UNION SELECT 'COLUMNS1', NULL FROM 'TABLE2';`
+- `UNION ALL` selects all rows from each table and combines them into a single table.(_include duplicate data_)
+
+> `SELECT 'COLUMNS' FROM 'TABLE' UNION ALL SELECT 'COLUMNS' FROM 'TABLE2';`
+
+## INSERT INTO
+- used to add new rows of data to a table in the database
+
+> `INSERT INTO 'TABLE' VALUES ('VALUE_LIST');`
+
+> `INSERT INTO 'TABLE('COLUMN_LIST')' VALUES ('VALUE_LIST');`
+
