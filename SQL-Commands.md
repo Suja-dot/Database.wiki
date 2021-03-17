@@ -55,3 +55,19 @@
 - `AS`, using a concatenation results in a new column
 
 > `SELECT CONCAT('COLUMN1',',','COLUMN2') AS 'NEW_COLUMN' FROM 'TABLE';`
+
+## JOIN
+- Create a temporary table with the joined tables' data(TABLE1.COLUMN1, TABLE1.COLUMN2, TABLE2.COLUMN1, TABLE2.COLUMN2...)
+> `SELECT 'TABLE1.COLUMN1', 'TABLE1.COLUMN2'... 'TABLE2.COLUMN1', 'TABLE2.COLUMN2'... FROM 'TABLE1', 'TABLE2' WHERE 'CONDITION' ...;`
+
+- INNER JOIN is equivalent to JOIN. It returns rows when there is a match between the tables.
+> `SELECT 'COLUMNS' FROM 'TABLE1' INNTER JOIN 'TABLE2' ON 'CONDITION'`
+
+
+- LEFT JOIN
+
+- RIGHT JOIN
+
+## AS
+- used for custom names to table
+> `SELECT 'NICKNAME.COLUMN1', 'NICKNAME_COLUMN2' FROM 'TABLE' AS 'NICKNAME' WHERE 'CONDITION'...`
