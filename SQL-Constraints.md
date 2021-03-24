@@ -15,3 +15,8 @@
 
 ### DEFAULT
 - While inserting data into a table, if no value is supplied to a column, then the column gets the value set as DEFAULT
+
+### AUTO INCREMENT
+- allow a unique number to be generated when a new record is inserted into a table
+- By default, the starting value for AUTO_INCREMENT is 1, and it will increment by 1 for each new record
+> `'COLUMN1' 'DATATYPE' NOT NULL AUTO_INCREMENT;`
