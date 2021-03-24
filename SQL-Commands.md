@@ -7,6 +7,21 @@
 ## SHOW 'COLUMNS' FROM 'TABLE'
 - display information about the columns in a given table.
 
+## CREATE
+- using for create table
+> `CREATE TABLE 'TABLE'`
+
+> `(`
+
+> `'COLUMN1' 'DATATYPE(SIZE)',`
+
+> `'COLUMN2' 'DATAYPTE(SIZE)',`
+
+> `....`
+
+> `);`
+
+
 ## SELECT 'COLUMN_LIST' FROM 'TABLE' (COLUMN_LIST include one or more columns)
 - select data from a database.
 - result is stored in a result table, which is called the result-set.
@@ -98,3 +113,11 @@
 
 > `INSERT INTO 'TABLE('COLUMN_LIST')' VALUES ('VALUE_LIST');`
 
+## UPDATE
+- allows us to alter data in the table
+- basic syntax of an UPDATE query with a WHERE clause is as follows
+> `UPDATE 'TABLE' SET 'COLUMN1=VALUE1', 'COLUMN2-VALUE2'... WHERE 'CONDITION';`
+
+## DELETE
+- remove data from table
+> `DELETE FROM 'TABLE' WHERE 'CONDITION';`
