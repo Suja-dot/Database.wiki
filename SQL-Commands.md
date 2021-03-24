@@ -20,6 +20,18 @@
 > `....`
 
 > `);`
+- If you want set **primary key**
+> `CREATE TABLE 'TABLE'`
+
+> `(`
+
+> `'COLUMN1' 'DATATYPE(SIZE)',`
+
+> `'COLUMN2' 'DATAYPTE(SIZE)',`
+
+> `PRIMARY KEY('COLUMN1')`
+
+> `);`
 
 
 ## SELECT 'COLUMN_LIST' FROM 'TABLE' (COLUMN_LIST include one or more columns)
