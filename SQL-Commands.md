@@ -7,7 +7,7 @@
 ## SHOW 'COLUMNS' FROM 'TABLE'
 - display information about the columns in a given table.
 
-## CREATE
+## CREATE TABLE
 - using for create table
 > `CREATE TABLE 'TABLE'`
 
@@ -32,6 +32,31 @@
 > `PRIMARY KEY('COLUMN1')`
 
 > `);`
+
+## ALTER TABLE
+- used to add, delete or modify columns in a existing table
+- add column
+> `ALTER TABLE 'TABLE' ADD 'COLUMN1' 'DATATYPE';`
+- delete column
+> `ALTER TABLE 'TABLE' DROP COLUMN 'COLUMN2';`
+- If you want drop whole table
+> `DROP TABLE 'TABLE';`
+- column1 -> column2 renaming
+> `ALTER TABLE 'TABLE' RENAME 'COLUMN1' TO 'COLUMN2'`
+- If you want rename table
+> `RENAME TABLE 'TABLE1' TO 'TABLE2';`
+
+## VIEW
+- virtual table that is based on the result-set of an SQL statement
+- contains rows and columns
+- Summarize data from various tables and use it to generate report
+> `CREATE VIEW 'VIEW' AS SELECT ....';`
+
+- When you want update view
+> `CREATE OR REPLACE VIEW 'VIEW' AS SELECT ...';`
+
+- When you want delete view
+> `DROP VIEW 'VIEW';`
 
 
 ## SELECT 'COLUMN_LIST' FROM 'TABLE' (COLUMN_LIST include one or more columns)
