@@ -92,10 +92,6 @@
 
 > `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'CONDITION';`
 
-- `LIKE` is useful when specifying a search condition within your WHERE clause. (_For example, When 'PATTERN' is 'A%', return 'COLUMN1' value include 'A...'. 'Andrew', 'Anthony'..._)
-
-> `SELECT 'COLUMN' FROM 'TABLE' WHERE 'COLUMN1' LIKE 'PATTERN'`;
-
 - `BETWEEN 'VALUE1' AND 'VALUE2'` is selects values within a range
 
 > `SELECT 'COLUMN_LIST' FROM 'TABLE' WHERE 'COLUMN' BETWEEN 'VALUE1' AND 'VALUE2';`
@@ -108,12 +104,32 @@
 
 > `SELECT CONCAT('COLUMN1',',','COLUMN2') AS 'NEW_COLUMN' FROM 'TABLE';`
 
+
+## LIKE
+- useful when specifying a search condition within your WHERE clause. (_For example, When 'PATTERN' is 'A%', return 'COLUMN1' value include 'A...'. 'Andrew', 'Anthony'..._)
+
+> `SELECT 'COLUMN' FROM 'TABLE' WHERE 'COLUMN1' LIKE 'PATTERN'`;
+
+- `_` means set number of character, below means find two letter words starting with A
+
+> `SELECT 'COLUMN' FROM 'TABLE' WHERE 'COLUMN1' LIKE 'A_';`
+
+- `%` means no limit on the number of characters, below means all words starting with a
+
+> `SELECT 'COLUMN' FROM 'TABLE' WHERE 'COLUMN1' LIKE 'A%';`
+
+- Any string whose first character is not A
+> `SELECT 'COLUMN' FROM 'TABLE' WHERE 'COLUMN1' LIKE '[^A]';`
+
+- Any string whose first character is A, B or C
+> `SELECT 'COLUMN' FROM 'TABLE' WHERE 'COLUMN1' LIKE '[ABC]' | '[A-C]';`
+
 ## JOIN
 - Create a temporary table with the joined tables' data(TABLE1.COLUMN1, TABLE1.COLUMN2, TABLE2.COLUMN1, TABLE2.COLUMN2...)
 > `SELECT 'TABLE1.COLUMN1', 'TABLE1.COLUMN2'... 'TABLE2.COLUMN1', 'TABLE2.COLUMN2'... FROM 'TABLE1', 'TABLE2' WHERE 'CONDITION' ...;`
 
 - `INNER JOIN` is equivalent to JOIN. It returns rows when there is a match between the tables.
-> `SELECT 'COLUMNS' FROM 'TABLE1' INNTER JOIN 'TABLE2';`
+> `SELECT 'COLUMNS' FROM 'TABLE1' INNER JOIN 'TABLE2' ON 'CONDITION';`
 
 ![IMAGE1](https://user-images.githubusercontent.com/79191046/111472117-003b3f80-876d-11eb-988b-2cff34aeca36.png)
 - `LEFT JOIN` returns all rows from the left table, even if there are no matches in the right table
