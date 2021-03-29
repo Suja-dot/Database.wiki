@@ -169,7 +169,12 @@
 ## UPDATE
 - allows us to alter data in the table
 - basic syntax of an UPDATE query with a WHERE clause is as follows
-> `UPDATE 'TABLE' SET 'COLUMN1=VALUE1', 'COLUMN2-VALUE2'... WHERE 'CONDITION';`
+> `UPDATE 'TABLE' SET 'COLUMN1=VALUE1', 'COLUMN2=VALUE2'... WHERE 'CONDITION';`
+
+- when using case when statement, can process multiple update
+> `UPDATE 'TABLE' SET CASE ... WHEN 'COLUMN1'='COMPAREVAL1' THEN 'RETURNVAL1' ELSE 'RETURNVAL2' END;`
+ex) UPDATE Salary SET sex = CASE sex WHEN 'm' THEN 'f' ELSE 'm' END;
+
 
 ## DELETE
 - remove data from table
