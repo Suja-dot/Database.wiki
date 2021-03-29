@@ -173,8 +173,10 @@
 
 - when using case when statement, can process multiple update
 > `UPDATE 'TABLE' SET CASE ... WHEN 'COLUMN1'='COMPAREVAL1' THEN 'RETURNVAL1' ELSE 'RETURNVAL2' END;`
-ex) UPDATE Salary SET sex = CASE sex WHEN 'm' THEN 'f' ELSE 'm' END;
 
+- ex) UPDATE Salary SET sex = CASE sex WHEN 'm' THEN 'f' ELSE 'm' END;
+
+![git1](https://user-images.githubusercontent.com/79191046/112788246-69885000-9095-11eb-9d98-543e1bececc7.PNG)
 
 ## DELETE
 - remove data from table
