@@ -181,3 +181,8 @@
 ## DELETE
 - remove data from table
 > `DELETE FROM 'TABLE' WHERE 'CONDITION';`
+
+## GROUP BY - HAVING
+- By `GROUP BY`, set the values for a specific column, Use the `HAVING` to apply conditions to the record group.
+
+> `SELECT 'COLUMN' FROM 'TABLE' GROUP BY 'COLUMN2' HAVING 'CONDITION';
