@@ -22,3 +22,14 @@
 - return the minimum value of an expression in a SELECT statement.
 
 > `SELECT MIN('COLUMN') AS 'NEW_COLUMN' FROM 'TABLE';`
+
+### DATEDIFF
+- return difference day
+
+> `DATEDIFF('day1','day2');`
+
+### TIMESTAMPDIFF
+- return difference timestamp
+- unit : SECOND, MINUTE, HOUR, DAY, WEEK, MONTH, QUARTER, YEAR
+
+> `TIMESTAMPDIFF('unit','day1','day2');`
